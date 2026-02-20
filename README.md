@@ -177,9 +177,6 @@ This is a **basic scraper** with limitations:
 - **[TikTok Downloader (PHP)](https://github.com/mikesmith-ge/tiktok-video-downloader-php)** – TikTok in PHP
 - **[Instagram Downloader (Python)](https://github.com/mikesmith-ge/instagram-media-downloader-python)** – Instagram media
 - **[Instagram Downloader (PHP)](https://github.com/mikesmith-ge/instagram-media-downloader-php)** – Instagram in PHP
-- **[Facebook Post Scraper (Node.js)](https://github.com/mikesmith-ge/facebook-post-scraper-nodejs)** – Facebook posts
-- **[Twitter Thread Downloader (Node.js)](https://github.com/mikesmith-ge/twitter-thread-downloader-nodejs)** – Archive Twitter threads
-- **[Telegram Channel Info (Node.js)](https://github.com/mikesmith-ge/telegram-channel-info-nodejs)** – Get channel stats
 
 [**See all tools →**](https://github.com/mikesmith-ge?tab=repositories)
 
