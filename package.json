@@ -1,0 +1,19 @@
+{
+  "name": "youtube-shorts-downloader-nodejs",
+  "version": "1.0.0",
+  "description": "Instaboost Tools - Social media scraper",
+  "main": "youtube-downloader.js",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "social-media",
+    "scraper",
+    "instaboost"
+  ],
+  "author": "Instaboost Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
